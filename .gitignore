@@ -1,0 +1,15 @@
+# Editor/IDE caches
+.clj-kondo/
+.lsp/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
